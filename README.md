@@ -6,7 +6,7 @@ Use cloud AI while client names and account numbers stay in your network.
 
 <img src="demo.gif" width="480" alt="Demo: an employee asks for a credit memo, the client details stay in the company network, and the finished memo appears on the screen">
 
-[Download this video with sound (MP4, about 2 MB)](demo.mp4?raw=true)
+[Download this video with sound (MP4, about 2 MB)](https://github.com/Voxentri-AI/hybrid-ai-privacy-gateway/raw/main/demo.mp4)
 
 ## The problem
 
